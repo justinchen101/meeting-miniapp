@@ -1,0 +1,8 @@
+<view>
+  <view wx:for="{{events}}" wx:key="_id">
+    <view>
+      <text>{{item.title}} - {{item.status}} - <button data-id="{{item._id}}" bindtap="edit">编辑</button></text>
+    </view>
+  </view>
+  <button bindtap="create">新建活动</button>
+</view>

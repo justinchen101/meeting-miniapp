@@ -1,0 +1,7 @@
+<view>
+  <view wx:for="{{attendees}}" wx:key="_id">
+    <view>
+      <text>{{item.name}} - {{item.mobile}} - {{item.company}} - {{item.checkedIn ? '已签到' : '未签到'}}</text>
+    </view>
+  </view>
+</view>

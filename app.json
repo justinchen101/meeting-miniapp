@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/event/detail/detail",
+    "pages/register/register",
+    "pages/my/registrations",
+    "pages/admin/dashboard/dashboard",
+    "pages/admin/checkin/checkin",
+    "pages/admin/attendees/attendees",
+    "pages/admin/events/events",
+    "components/header/header"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "会议报名",
+    "navigationBarTextStyle": "black"
+  }
+}

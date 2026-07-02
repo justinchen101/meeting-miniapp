@@ -1,0 +1,4 @@
+.page { padding:16px }
+.event-item { padding:12px; border-bottom:1px solid #eee }
+.title { font-size:16px; display:block }
+.time { color:#888 }

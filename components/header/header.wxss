@@ -1,0 +1,2 @@
+.header { padding:12px; background:#fff; border-bottom:1px solid #eee }
+.header .title { font-size:18px }

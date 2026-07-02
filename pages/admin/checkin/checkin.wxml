@@ -1,0 +1,5 @@
+<view>
+  <button bindtap="scanCode">扫码签到</button>
+  <input placeholder="请输入手机号或姓名" bindinput="onInput"/>
+  <button bindtap="searchAndCheckin">检索并签到</button>
+</view>

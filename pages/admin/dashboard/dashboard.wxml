@@ -1,0 +1,5 @@
+<view>
+  <button bindtap="openCheckin">扫码/手动签到</button>
+  <button bindtap="openAttendees">查看报名名单</button>
+  <button bindtap="exportCsv">导出 CSV</button>
+</view>

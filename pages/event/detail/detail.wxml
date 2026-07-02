@@ -1,0 +1,8 @@
+<view>
+  <text class="title">{{event.title}}</text>
+  <text>{{event.description}}</text>
+  <text>时间：{{event.startTime}}</text>
+  <text>地点：{{event.location}}</text>
+  <button bindtap="goRegister">我要报名</button>
+  <button bindtap="openAdmin" wx:if="{{isAdmin}}">管理员：签到/导出</button>
+</view>

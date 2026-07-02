@@ -1,0 +1,9 @@
+<form bindsubmit="onSubmit">
+  <input name="name" placeholder="姓名" />
+  <input name="mobile" placeholder="手机号" />
+  <input name="company" placeholder="单位" />
+  <picker name="ticketType" bindchange="onTicketChange" range="{{ticketTypes}}">
+    <view>{{ticketTypes[index] || '普通'}}</view>
+  </picker>
+  <button formType="submit">提交报名</button>
+</form>

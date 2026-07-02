@@ -1,0 +1,8 @@
+<view class="page">
+  <block wx:for="{{events}}" wx:key="_id">
+    <view class="event-item" data-id="{{item._id}}" bindtap="openEvent">
+      <text class="title">{{item.title}}</text>
+      <text class="time">{{item.startTime}}</text>
+    </view>
+  </block>
+</view>
